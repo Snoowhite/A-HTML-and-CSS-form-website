@@ -1,0 +1,82 @@
+body {
+    background-color: rgb(81, 255, 0);
+    color: whitesmoke;
+}
+.container {
+    background-color: #ffffff2d;
+    width: 80%;
+    max-width: 600px;
+    border-radius: 10px;
+    margin: 20px auto;
+    padding: 10px 20px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.281);
+}
+.center {
+    text-align: center;
+}
+.description {
+    font-size: 1.2em;
+}
+fieldset {
+    border: 1px solid rgba(29, 28, 28, 0.315);
+    border-radius: 6px;
+    margin: 20px 0;
+    padding: 20px;
+}
+fieldset legend {
+    font-size: 1.3rem;
+    font-weight: 600px;
+}
+label {
+    font-size: 1.2rem;
+}
+label:not(.contact-method) {
+    display: block;
+    margin: 7px 0;
+}
+input:not(.contact-method-btn), textarea {
+    background-color: #ffffff1a;
+    width: 90%;
+    border: 1px solid gray;
+    border-radius: 6px;
+    padding: 10px;
+}
+input, input::placeholder, textarea {
+    color: whitesmoke ;
+}
+.contact-method-btn {
+    appearance: none;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    border: 2px solid gray;
+    vertical-align: bottom;
+}
+.contact-method-btn::before {
+    display: block;
+    content: " ";
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    transform: translate(3px, 3px) scale(0);
+    transition: all 0.3s ease-in;
+}
+.contact-method-btn:checked::before {
+    transform: translate(3px, 3px) scale(1);
+    background-color: rgba(1, 24, 0, 0.671);
+}
+.submit-btn {
+    cursor: pointer;
+    background-color: royalblue;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 6px;
+    font-size: 1.1rem;
+    display: block;
+    border: none;
+    margin: auto;
+    transition: 0.3s ease-in;
+}
+.submit-btn:hover {
+    background-color: rgb(23, 70, 211);
+}
